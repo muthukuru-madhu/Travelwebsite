@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Explorer | Discover Your Next Adventure</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore beautiful destinations around the world with Travel Explorer. Discover affordable tour packages, experienced guides, and safe, unforgettable travel experiences.">
+  <meta name="keywords" content="travel explorer, tourism website, tour packages, travel agency, budget travel, luxury tourism, world tour, adventure packages">
+  <meta name="author" content="Travel Explorer">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Travel Explorer | Discover Your Next Adventure">
+  <meta property="og:description" content="Explore beautiful destinations around the world with Travel Explorer. Unforgettable experiences, budget-friendly packages, and 24/7 support.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://travelexplorer.com">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header" class="navbar-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-earth-americas"></i> Travel Explorer
+      </a>
+      
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="packages.html" class="nav-link">Packages</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Slides/Background Image Slider -->
+  <section class="hero-section" id="hero">
+    <div class="slider-container">
+      <!-- Slide 1 -->
+      <div class="slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');"></div>
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80');"></div>
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1510414842594-fc614ea9a16a?auto=format&fit=crop&w=1920&q=80');"></div>
+    </div>
+    
+    <div class="hero-content container">
+      <h1 class="fade-in">Discover Your Next Adventure</h1>
+      <p class="fade-in">Explore beautiful destinations around the world with unforgettable experiences.</p>
+      <div class="hero-buttons fade-in">
+        <a href="packages.html" class="btn btn-primary btn-ripple">Explore Tours</a>
+        <a href="contact.html" class="btn btn-accent btn-ripple">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Slider Nav Dots -->
+    <div class="slider-dots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="services-section section-padding" id="why-choose-us">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Why Choose Us</h2>
+        <p>We craft the perfect experiences that make your travel delightful, safe, and comfortable.</p>
+      </div>
+      
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card text-center card-lift" id="service-guides">
+          <div class="icon-box">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3>Experienced Guides</h3>
+          <p>Our professional, local guides will make your tour highly informative, immersive, and fun.</p>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card text-center card-lift" id="service-packages">
+          <div class="icon-box">
+            <i class="fa-solid fa-tags"></i>
+          </div>
+          <h3>Affordable Packages</h3>
+          <p>We provide the best experiences at competitive prices, offering transparent and honest pricing.</p>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card text-center card-lift" id="service-safe">
+          <div class="icon-box">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3>Safe Travel</h3>
+          <p>Your safety is our top priority. We partner with highly certified transit, lodging, and safety teams.</p>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-card text-center card-lift" id="service-support">
+          <div class="icon-box">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>We are always available for you. Get active assistance anytime, before, during, and after your trip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations Section -->
+  <section class="destinations-section section-padding bg-light" id="popular-destinations">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Popular Destinations</h2>
+        <p>Take a look at these stunning handpicked places around the world that are waiting for you.</p>
+      </div>
+
+      <div class="destinations-grid">
+        <!-- Bali -->
+        <div class="destination-card card-lift" id="dest-bali">
+          <div class="dest-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Exotic temples and beaches in Bali, Indonesia">
+            <span class="dest-tag">Beach</span>
+          </div>
+          <div class="dest-content">
+            <h3>Bali</h3>
+            <p>Immerse yourself in rich culture, stunning beaches, tropical rainforests, and spiritual retreats in Bali.</p>
+            <div class="dest-footer">
+              <span class="price">From ₹45,000</span>
+              <a href="contact.html?destination=Bali" class="btn btn-secondary btn-sm btn-ripple">Book Tour</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maldives -->
+        <div class="destination-card card-lift" id="dest-maldives">
+          <div class="dest-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Overwater villas in Maldives">
+            <span class="dest-tag">Luxury</span>
+          </div>
+          <div class="dest-content">
+            <h3>Maldives</h3>
+            <p>Experience paradise on earth with pristine white sands, crystal blue lagoons, and luxury overwater villas.</p>
+            <div class="dest-footer">
+              <span class="price">From ₹85,000</span>
+              <a href="contact.html?destination=Maldives" class="btn btn-secondary btn-sm btn-ripple">Book Tour</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paris -->
+        <div class="destination-card card-lift" id="dest-paris">
+          <div class="dest-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower standing beautiful in Paris, France">
+            <span class="dest-tag">Family</span>
+          </div>
+          <div class="dest-content">
+            <h3>Paris</h3>
+            <p>Explore the city of lights, legendary museums, classical art, exquisite dining, and world-famous landmarks.</p>
+            <div class="dest-footer">
+              <span class="price">From ₹72,000</span>
+              <a href="contact.html?destination=Paris" class="btn btn-secondary btn-sm btn-ripple">Book Tour</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Switzerland -->
+        <div class="destination-card card-lift" id="dest-switzerland">
+          <div class="dest-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Alpine peaks and valleys in Switzerland">
+            <span class="dest-tag">Adventure</span>
+          </div>
+          <div class="dest-content">
+            <h3>Switzerland</h3>
+            <p>Marvel at spectacular snow-capped peaks, alpine valleys, sparkling lakes, and beautiful train journeys.</p>
+            <div class="dest-footer">
+              <span class="price">From ₹95,000</span>
+              <a href="contact.html?destination=Switzerland" class="btn btn-secondary btn-sm btn-ripple">Book Tour</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-4">
+        <a href="packages.html" class="btn btn-primary btn-ripple">View All Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>What Our Travelers Say</h2>
+        <p>Read inspiring travel reviews and testimonials from our wonderful clients around India.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Review 1 -->
+        <div class="testimonial-card card-lift" id="testimonial-1">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Our family trip to Switzerland was absolute perfection! Everything was arranged perfectly—from comfortable hotels to scenic transfers. Highly recommend!"</p>
+          <div class="user-info">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Priya Sharma, satisfied traveler">
+            <div>
+              <h4>Priya Sharma</h4>
+              <span>Delhi, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card card-lift" id="testimonial-2">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p class="review-text">"The Bali adventure was incredible! Our guide was extremely knowledgeable, and the beach packages were perfectly customized to fit our active routine."</p>
+          <div class="user-info">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Amit Patel, adventure traveler">
+            <div>
+              <h4>Amit Patel</h4>
+              <span>Mumbai, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card card-lift" id="testimonial-3">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Absolutely top-notch service in Maldives! It was an unforgettable luxury honeymoon. The overwater villa experience was beyond beautiful."</p>
+          <div class="user-info">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Anjali Rao, luxury traveler">
+            <div>
+              <h4>Anjali Rao</h4>
+              <span>Bangalore, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section section-padding bg-primary" id="newsletter">
+    <div class="container text-center">
+      <div class="newsletter-content">
+        <h2>Subscribe To Our Newsletter</h2>
+        <p>Stay updated with our latest tour packages, special holiday discounts, and travel guides.</p>
+        
+        <form class="newsletter-form" id="newsletter-form">
+          <div class="form-group">
+            <input type="email" id="newsletter-email" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit" class="btn btn-accent btn-ripple">Subscribe</button>
+          </div>
+          <p class="newsletter-message" id="newsletter-message"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-section bg-dark text-light" id="footer">
+    <div class="container footer-grid">
+      <!-- Footer Column 1: Info -->
+      <div class="footer-col" id="footer-about">
+        <h3><i class="fa-solid fa-earth-americas"></i> Travel Explorer</h3>
+        <p>Your premium gateway to exceptional holiday tours, custom honeymoon packages, and thrilling adventures globally.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Footer Column 2: Quick Links -->
+      <div class="footer-col" id="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Column 3: Destinations -->
+      <div class="footer-col" id="footer-destinations">
+        <h3>Popular Destinations</h3>
+        <ul>
+          <li><a href="packages.html">Bali, Indonesia</a></li>
+          <li><a href="packages.html">Maldives Islands</a></li>
+          <li><a href="packages.html">Paris, France</a></li>
+          <li><a href="packages.html">Swiss Alps</a></li>
+          <li><a href="packages.html">Tokyo, Japan</a></li>
+        </ul>
+      </div>
+
+      <!-- Footer Column 4: Contact info -->
+      <div class="footer-col" id="footer-contact">
+        <h3>Contact Info</h3>
+        <ul class="contact-info-list">
+          <li><i class="fa-solid fa-location-dot"></i> 402, Sunset Plaza, Bandra West, Mumbai, Maharashtra - 400050</li>
+          <li><i class="fa-solid fa-phone"></i> +91 22 2640 1234</li>
+          <li><i class="fa-solid fa-envelope"></i> info@travelexplorer.in</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 Travel Explorer. All rights reserved. Designed with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

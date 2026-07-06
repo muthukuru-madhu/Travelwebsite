@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Travel Explorer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Get in touch with Travel Explorer or book your custom tour packages immediately. Submit our secure contact booking form, find our office address, and check business hours.">
+  <meta name="keywords" content="book travel packages, travel agency contact, tour bookings, mumbai travel agency, contact travel explorer">
+  <meta name="author" content="Travel Explorer">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Contact & Booking | Travel Explorer">
+  <meta property="og:description" content="Reach our support agents or book your next holiday directly. Custom options, honest pricing, and active assistance.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://travelexplorer.com/contact.html">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header" class="navbar-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-earth-americas"></i> Travel Explorer
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="packages.html" class="nav-link">Packages</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="page-banner" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1920&q=80');">
+    <div class="container text-center">
+      <h1 class="fade-in">Book Your Adventure</h1>
+      <p class="fade-in">Get in touch with us to tailor your custom dream vacation blueprints today.</p>
+    </div>
+  </section>
+
+  <!-- Contact Grid Section -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container contact-grid">
+      
+      <!-- Booking Form Block -->
+      <div class="contact-form-wrapper fade-in" id="booking-form-block">
+        <h2>Custom Booking Inquiry</h2>
+        <p>Fill out this form to let our travel architects custom-tailor your vacation blueprint. We reply within 12 hours.</p>
+        
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-col">
+              <label for="book-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="book-name" placeholder="John Doe" required>
+              <p class="error-msg" id="err-name">Please enter your full name.</p>
+            </div>
+            <div class="form-col">
+              <label for="book-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="book-email" placeholder="john@example.com" required>
+              <p class="error-msg" id="err-email">Please enter a valid email address.</p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-col">
+              <label for="book-phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="book-phone" placeholder="9876543210" required>
+              <p class="error-msg" id="err-phone">Please enter a valid 10-digit phone number.</p>
+            </div>
+            <div class="form-col">
+              <label for="book-destination">Destination <span class="required">*</span></label>
+              <select id="book-destination" required>
+                <option value="" disabled selected>-- Select Destination --</option>
+                <option value="Bali">Bali, Indonesia</option>
+                <option value="Maldives">Maldives Islands</option>
+                <option value="Paris">Paris, France</option>
+                <option value="Switzerland">Swiss Alps, Switzerland</option>
+                <option value="Rome">Rome, Italy</option>
+                <option value="Tokyo">Tokyo, Japan</option>
+                <option value="Sydney">Sydney, Australia</option>
+                <option value="Riviera">French Riviera</option>
+                <option value="Custom">Other / Custom Location</option>
+              </select>
+              <p class="error-msg" id="err-destination">Please select a destination.</p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-col">
+              <label for="book-date">Travel Date <span class="required">*</span></label>
+              <input type="date" id="book-date" required>
+              <p class="error-msg" id="err-date">Please select a valid future date.</p>
+            </div>
+            <div class="form-col">
+              <label for="book-people">Number of People <span class="required">*</span></label>
+              <input type="number" id="book-people" min="1" max="100" placeholder="1" required>
+              <p class="error-msg" id="err-people">Please enter a number between 1 and 100.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="book-message">Message / Custom Requests</label>
+            <textarea id="book-message" rows="5" placeholder="Let us know about food preferences, hotel ratings, flight preferences, or child accommodations..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-ripple w-full">Submit Booking Inquiry</button>
+          
+          <div class="success-alert" id="booking-success">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Thank you! Your booking inquiry was submitted successfully. Our lead travel architect will contact you shortly!</span>
+          </div>
+        </form>
+      </div>
+
+      <!-- Contact Info Sidebar -->
+      <div class="contact-info-wrapper fade-in" id="contact-info-sidebar">
+        <h2>Contact Details</h2>
+        <p>Drop by our offices, give us a phone call, or send an email. We are highly active and responsive at all times.</p>
+        
+        <div class="contact-card-list">
+          <!-- Address -->
+          <div class="contact-detail-card card-lift">
+            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="text-box">
+              <h3>Corporate Office</h3>
+              <p>402, Sunset Plaza, Bandra West, Mumbai, Maharashtra - 400050</p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="contact-detail-card card-lift">
+            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+            <div class="text-box">
+              <h3>Telephone Calls</h3>
+              <p>+91 22 2640 1234</p>
+              <p>+91 98200 98200 (Hotline)</p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-detail-card card-lift">
+            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+            <div class="text-box">
+              <h3>Email Queries</h3>
+              <p>info@travelexplorer.in</p>
+              <p>bookings@travelexplorer.in</p>
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div class="contact-detail-card card-lift">
+            <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
+            <div class="text-box">
+              <h3>Business Hours</h3>
+              <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+              <p>Sunday: Closed (Available for emergency bookings)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Google Maps Section -->
+  <section class="map-section fade-in" id="map-section">
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.4795779032585!2d72.82561937510408!3d19.042686882155794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9413ca78f5f%3A0x8fc898e10db5177b!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1689255000000!5m2!1sen!2sin" 
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade" 
+        title="Travel Explorer Corporate Headquarters Location Map">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-section bg-dark text-light" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-col" id="footer-about">
+        <h3><i class="fa-solid fa-earth-americas"></i> Travel Explorer</h3>
+        <p>Your premium gateway to exceptional holiday tours, custom honeymoon packages, and thrilling adventures globally.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col" id="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-destinations">
+        <h3>Popular Destinations</h3>
+        <ul>
+          <li><a href="packages.html">Bali, Indonesia</a></li>
+          <li><a href="packages.html">Maldives Islands</a></li>
+          <li><a href="packages.html">Paris, France</a></li>
+          <li><a href="packages.html">Swiss Alps</a></li>
+          <li><a href="packages.html">Tokyo, Japan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-contact">
+        <h3>Contact Info</h3>
+        <ul class="contact-info-list">
+          <li><i class="fa-solid fa-location-dot"></i> 402, Sunset Plaza, Bandra West, Mumbai, Maharashtra - 400050</li>
+          <li><i class="fa-solid fa-phone"></i> +91 22 2640 1234</li>
+          <li><i class="fa-solid fa-envelope"></i> info@travelexplorer.in</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 Travel Explorer. All rights reserved. Designed with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

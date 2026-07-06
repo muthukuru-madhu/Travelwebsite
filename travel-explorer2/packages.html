@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages | Travel Explorer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Choose from over 8 exclusive holiday tour packages curated by Travel Explorer. Adventure, Beach, Family, and Luxury holidays across Bali, Paris, Swiss Alps, Maldives, and more.">
+  <meta name="keywords" content="tourism packages, family holiday package, luxury resort packages, budget tour packages, beach holidays, adventure tour">
+  <meta name="author" content="Travel Explorer">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Tour Packages | Travel Explorer">
+  <meta property="og:description" content="Discover our handpicked vacation and adventure packages with transparent Indian Rupee pricing, verified ratings, and top guides.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://travelexplorer.com/packages.html">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header" class="navbar-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-earth-americas"></i> Travel Explorer
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="packages.html" class="nav-link active">Packages</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="page-banner" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');">
+    <div class="container text-center">
+      <h1 class="fade-in">Our Exclusive Packages</h1>
+      <p class="fade-in">Unbeatable travel arrangements customized to match your holiday criteria.</p>
+    </div>
+  </section>
+
+  <!-- Packages with Filter Section -->
+  <section class="packages-section section-padding" id="packages">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Choose Your Dream Package</h2>
+        <p>Filter through our exclusive collection of handpicked international holidays designed for your perfect memories.</p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="filter-controls text-center fade-in" id="filter-controls">
+        <button class="filter-btn active" data-filter="all">All Packages</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+        <button class="filter-btn" data-filter="beach">Beach</button>
+        <button class="filter-btn" data-filter="family">Family</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+      </div>
+
+      <!-- Packages Grid (At least 8 packages) -->
+      <div class="packages-grid" id="packages-grid">
+        
+        <!-- Package 1: Bali Getaway (Beach) -->
+        <div class="package-card card-lift" data-category="beach" id="pkg-bali">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Serene beaches and palm trees of Bali, Indonesia">
+            <span class="pkg-category">Beach</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <h3>Bali Leisure Getaway</h3>
+            <p>Unwind with guided tours of historic Balinese temples, clean surf-side yoga, private cruises, and traditional beachside dinners.</p>
+            <div class="pkg-footer">
+              <span class="price">₹45,000 <small>per person</small></span>
+              <a href="contact.html?destination=Bali Getaway" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 2: Swiss Alpine Thrills (Adventure) -->
+        <div class="package-card card-lift" data-category="adventure" id="pkg-swiss">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Snow covered mountains in Switzerland">
+            <span class="pkg-category">Adventure</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <h3>Swiss Alpine Thrills</h3>
+            <p>Get ready for thrilling mountain hiking, skiing, paragliding over Swiss villages, and riding the scenic Glacier Express.</p>
+            <div class="pkg-footer">
+              <span class="price">₹95,000 <small>per person</small></span>
+              <a href="contact.html?destination=Swiss Adventure" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 3: Paris Romance & Arts (Family) -->
+        <div class="package-card card-lift" data-category="family" id="pkg-paris">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower in Paris France">
+            <span class="pkg-category">Family</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <h3>Paris Romance &amp; Arts</h3>
+            <p>Walk down historical streets, enjoy skip-the-line Louvre passes, a romantic Seine River boat cruise, and Eiffel Tower dinner.</p>
+            <div class="pkg-footer">
+              <span class="price">₹72,000 <small>per person</small></span>
+              <a href="contact.html?destination=Paris Tour" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 4: Maldives Private Lagoon (Luxury) -->
+        <div class="package-card card-lift" data-category="luxury" id="pkg-maldives">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Luxury overwater bungalow in Maldives">
+            <span class="pkg-category">Luxury</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <h3>Maldives Royal Lagoon</h3>
+            <p>Indulge in absolute luxury: premium all-inclusive overwater villas, custom infinity pool sessions, and private yacht sunset excursions.</p>
+            <div class="pkg-footer">
+              <span class="price">₹1,25,000 <small>per person</small></span>
+              <a href="contact.html?destination=Maldives Royal Lagoon" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 5: Ancient Rome Exploration (Family) -->
+        <div class="package-card card-lift" data-category="family" id="pkg-rome">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=800&q=80" alt="Historical Colosseum in Rome, Italy">
+            <span class="pkg-category">Family</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.6</span>
+            </div>
+            <h3>Colosseum &amp; Vatican Heritage</h3>
+            <p>Perfect for families! Experience historical Colosseum walks, guided Vatican Museum entry, and traditional Italian cooking classes.</p>
+            <div class="pkg-footer">
+              <span class="price">₹68,000 <small>per person</small></span>
+              <a href="contact.html?destination=Rome Vatican Tour" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 6: Tokyo Tech & Tradition (Adventure) -->
+        <div class="package-card card-lift" data-category="adventure" id="pkg-tokyo">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Pagoda surrounded by autumn leaves in Tokyo, Japan">
+            <span class="pkg-category">Adventure</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <h3>Tokyo Tech &amp; Shrines</h3>
+            <p>Explore high-tech neon districts of Shinjuku, historical Asakusa temples, Mount Fuji day trips, and delicious authentic sushi tours.</p>
+            <div class="pkg-footer">
+              <span class="price">₹82,000 <small>per person</small></span>
+              <a href="contact.html?destination=Tokyo Mt Fuji Tour" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 7: Sydney Coastline & Reef (Beach) -->
+        <div class="package-card card-lift" data-category="beach" id="pkg-sydney">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80" alt="Sydney Opera House in Australia">
+            <span class="pkg-category">Beach</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <h3>Sydney Harbour &amp; Surf</h3>
+            <p>Visit Australia's sunny beaches, Bondi coastal trails, Sydney Opera House backstage, and dive deep in spectacular reefs.</p>
+            <div class="pkg-footer">
+              <span class="price">₹1,10,000 <small>per person</small></span>
+              <a href="contact.html?destination=Sydney Harbour Surf" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package 8: French Riviera Prestige (Luxury) -->
+        <div class="package-card card-lift" data-category="luxury" id="pkg-riviera">
+          <div class="pkg-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=800&q=80" alt="Italian and French coast overlooking blue sea">
+            <span class="pkg-category">Luxury</span>
+          </div>
+          <div class="pkg-content">
+            <div class="pkg-meta">
+              <span class="duration"><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <h3>French Riviera Prestige</h3>
+            <p>Soak up the absolute glamour of Nice, Cannes, and Monaco with private sportscar rentals, VIP beach clubs, and five-star luxury suites.</p>
+            <div class="pkg-footer">
+              <span class="price">₹1,48,000 <small>per person</small></span>
+              <a href="contact.html?destination=French Riviera Prestige" class="btn btn-primary btn-sm btn-ripple">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-section bg-dark text-light" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-col" id="footer-about">
+        <h3><i class="fa-solid fa-earth-americas"></i> Travel Explorer</h3>
+        <p>Your premium gateway to exceptional holiday tours, custom honeymoon packages, and thrilling adventures globally.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col" id="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-destinations">
+        <h3>Popular Destinations</h3>
+        <ul>
+          <li><a href="packages.html">Bali, Indonesia</a></li>
+          <li><a href="packages.html">Maldives Islands</a></li>
+          <li><a href="packages.html">Paris, France</a></li>
+          <li><a href="packages.html">Swiss Alps</a></li>
+          <li><a href="packages.html">Tokyo, Japan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-contact">
+        <h3>Contact Info</h3>
+        <ul class="contact-info-list">
+          <li><i class="fa-solid fa-location-dot"></i> 402, Sunset Plaza, Bandra West, Mumbai, Maharashtra - 400050</li>
+          <li><i class="fa-solid fa-phone"></i> +91 22 2640 1234</li>
+          <li><i class="fa-solid fa-envelope"></i> info@travelexplorer.in</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 Travel Explorer. All rights reserved. Designed with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

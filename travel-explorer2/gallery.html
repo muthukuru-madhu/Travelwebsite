@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Travel Explorer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Browse our collection of 12+ spectacular holiday photographs capturing sunny beaches, snow mountain adventures, family road trips, and premium stays globally.">
+  <meta name="keywords" content="travel photography, beautiful destinations, vacation images, travel gallery, tourist spots photos">
+  <meta name="author" content="Travel Explorer">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Photo Gallery | Travel Explorer">
+  <meta property="og:description" content="See real, high-resolution photographs from our travelers' adventures around the world. Be inspired to plan your next escape.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://travelexplorer.com/gallery.html">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header" class="navbar-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-earth-americas"></i> Travel Explorer
+      </a>
+      
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="packages.html" class="nav-link">Packages</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="page-banner" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1920&q=80');">
+    <div class="container text-center">
+      <h1 class="fade-in">Travel Photo Gallery</h1>
+      <p class="fade-in">Visual stories of real travelers capturing pure moments across the globe.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Inspiring Destinations</h2>
+        <p>Click on any photo to launch our custom full-screen lightbox viewer and enjoy high-resolution details.</p>
+      </div>
+
+      <!-- Responsive Masonry / Grid Gallery -->
+      <div class="gallery-grid" id="gallery-grid">
+        
+        <!-- Image 1 -->
+        <div class="gallery-item" id="gal-1">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Beautiful sunny tropical beach with white sand and clear turquoise sea">
+          <div class="gallery-overlay">
+            <span class="category">Beach</span>
+            <h3>Tropical Paradise</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item" id="gal-2">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Adventure camper standing near offroad vehicle on a rocky cliff watching sunset">
+          <div class="gallery-overlay">
+            <span class="category">Adventure</span>
+            <h3>Cliffside Camping</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="gallery-item" id="gal-3">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Happy family paddling together in a blue lake with scenic green hills">
+          <div class="gallery-overlay">
+            <span class="category">Family</span>
+            <h3>Lake Boating</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="gallery-item" id="gal-4">
+          <img src="https://images.unsplash.com/photo-1510414842594-fc614ea9a16a?auto=format&fit=crop&w=800&q=80" alt="Luxury resort lounge chairs under palms in front of turquoise ocean water">
+          <div class="gallery-overlay">
+            <span class="category">Luxury</span>
+            <h3>Overwater Resort</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="gallery-item" id="gal-5">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Two travelers navigating wooden boat in a majestic canyon river">
+          <div class="gallery-overlay">
+            <span class="category">Adventure</span>
+            <h3>Canyon Kayaking</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="gallery-item" id="gal-6">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Travel map, passport, compass, and planning accessories on rustic table">
+          <div class="gallery-overlay">
+            <span class="category">Luxury</span>
+            <h3>Wander Blueprint</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 7 -->
+        <div class="gallery-item" id="gal-7">
+          <img src="https://images.unsplash.com/photo-1498307833015-e7b400441eb8?auto=format&fit=crop&w=800&q=80" alt="Stunning historical bridge over beautiful European canal with gondolas">
+          <div class="gallery-overlay">
+            <span class="category">Family</span>
+            <h3>Venetian Canal</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 8 -->
+        <div class="gallery-item" id="gal-8">
+          <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80" alt="Traveler walking down historical colorful streets of Lisbon, Portugal">
+          <div class="gallery-overlay">
+            <span class="category">Adventure</span>
+            <h3>Street Wandering</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 9 -->
+        <div class="gallery-item" id="gal-9">
+          <img src="https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=800&q=80" alt="Spectacular red rocks and canyons of Antelope Canyon, USA">
+          <div class="gallery-overlay">
+            <span class="category">Adventure</span>
+            <h3>Antelope Canyon</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 10 -->
+        <div class="gallery-item" id="gal-10">
+          <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=800&q=80" alt="Picturesque cliffside village of Positano on the Amalfi Coast of Italy">
+          <div class="gallery-overlay">
+            <span class="category">Luxury</span>
+            <h3>Positano Cliffs</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 11 -->
+        <div class="gallery-item" id="gal-11">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80" alt="Infinity swimming pool overlooking pristine sunset beach and luxury villa">
+          <div class="gallery-overlay">
+            <span class="category">Luxury</span>
+            <h3>Infinity Horizon</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+        <!-- Image 12 -->
+        <div class="gallery-item" id="gal-12">
+          <img src="https://images.unsplash.com/photo-1465778893808-9b3d1b443be4?auto=format&fit=crop&w=800&q=80" alt="Scenic railway train traversing breathtaking mountain bridge and green forests">
+          <div class="gallery-overlay">
+            <span class="category">Family</span>
+            <h3>Alpine Rail Express</h3>
+            <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal Container -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    <div class="lightbox-content">
+      <img src="" id="lightbox-img" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer-section bg-dark text-light" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-col" id="footer-about">
+        <h3><i class="fa-solid fa-earth-americas"></i> Travel Explorer</h3>
+        <p>Your premium gateway to exceptional holiday tours, custom honeymoon packages, and thrilling adventures globally.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col" id="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-destinations">
+        <h3>Popular Destinations</h3>
+        <ul>
+          <li><a href="packages.html">Bali, Indonesia</a></li>
+          <li><a href="packages.html">Maldives Islands</a></li>
+          <li><a href="packages.html">Paris, France</a></li>
+          <li><a href="packages.html">Swiss Alps</a></li>
+          <li><a href="packages.html">Tokyo, Japan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col" id="footer-contact">
+        <h3>Contact Info</h3>
+        <ul class="contact-info-list">
+          <li><i class="fa-solid fa-location-dot"></i> 402, Sunset Plaza, Bandra West, Mumbai, Maharashtra - 400050</li>
+          <li><i class="fa-solid fa-phone"></i> +91 22 2640 1234</li>
+          <li><i class="fa-solid fa-envelope"></i> info@travelexplorer.in</li>
+          <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 Travel Explorer. All rights reserved. Designed with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>
